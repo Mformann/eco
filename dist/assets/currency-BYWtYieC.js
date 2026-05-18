@@ -1,0 +1,1 @@
+function r(n,t="INR"){const i=Number(n);if(isNaN(i))return"₹0.00";try{return i.toLocaleString("en-IN",{style:"currency",currency:t,minimumFractionDigits:2,maximumFractionDigits:2})}catch{return`${t==="INR"?"₹":"$"}${i.toLocaleString("en-IN",{minimumFractionDigits:2,maximumFractionDigits:2})}`}}export{r as f};

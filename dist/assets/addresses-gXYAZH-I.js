@@ -1,0 +1,1 @@
+import{y as d}from"./index-CyTmn3Kd.js";const r=()=>d.get("/addresses").then(s=>s.data),n=s=>d.post("/addresses",s).then(e=>e.data),c=(s,e)=>d.patch(`/addresses/${s}`,e).then(t=>t.data),o=s=>d.delete(`/addresses/${s}`).then(e=>e.data);export{n as c,o as d,r as g,c as u};

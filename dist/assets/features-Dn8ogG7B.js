@@ -1,0 +1,1 @@
+import{y as a}from"./index-CyTmn3Kd.js";const u=e=>a.get("/features",{params:e?{subcategoryId:e}:{}}).then(t=>t.data),n=e=>a.post("/features",e).then(t=>t.data),d=(e,t)=>a.put(`/features/${e}`,t).then(s=>s.data),o=e=>a.delete(`/features/${e}`).then(t=>t.data);export{n as c,o as d,u as g,d as u};

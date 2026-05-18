@@ -1,0 +1,6 @@
+import{G as t,an as e,L as a}from"./index-CyTmn3Kd.js";import{u as o}from"./usePageTitle-BQMet95-.js";/**
+ * @license lucide-react v0.577.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const s=[["path",{d:"M12 22V12",key:"d0xqtd"}],["path",{d:"m16.5 14.5 5 5",key:"ozpm51"}],["path",{d:"m16.5 19.5 5-5",key:"syf6b9"}],["path",{d:"M21 10.5V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.729l7 4a2 2 0 0 0 2 .001l.13-.074",key:"isw6gs"}],["path",{d:"M3.29 7 12 12l8.71-5",key:"19ckod"}],["path",{d:"m7.5 4.27 8.997 5.148",key:"9yrvtv"}]],n=t("package-x",s);function c(){return o("Page Not Found"),e.jsxs("div",{className:"min-h-[60vh] flex flex-col items-center justify-center px-4 text-center",children:[e.jsx(n,{className:"h-20 w-20 text-gray-300 mb-6"}),e.jsx("h1",{className:"text-4xl font-bold text-gray-900 mb-2",children:"404"}),e.jsx("p",{className:"text-lg text-gray-500 mb-6",children:"The page you're looking for doesn't exist or has been moved."}),e.jsx(a,{to:"/",className:"inline-block px-6 py-2.5 bg-brand-blue text-white text-sm font-semibold rounded-xl hover:bg-blue-800 transition-colors",children:"Back to Home"})]})}export{c as default};
