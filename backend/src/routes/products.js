@@ -146,7 +146,7 @@ router.get('/', async (req, res) => {
     });
   } catch (err) {
     logger.error(err);
-    res.status(500).json({ error: 'Internal server error' });
+    res.status(500).json({ error: err.message });
   }
 });
 

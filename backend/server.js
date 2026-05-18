@@ -1,3 +1,4 @@
+console.log("--- APP IS STARTING ---");
 import 'dotenv/config';
 
 // ─── Startup env validation ──────────────────────────────────────────────────
@@ -87,13 +88,16 @@ app.use((req, res, next) => {
   next();
 });
 
-// Hardcode the allowed origins to guarantee it works on Hostinger
-const ALLOWED_ORIGINS = [
-  'https://midnightblue-moose-410428.hostingersite.com',
-  'https://slategrey-antelope-260243.hostingersite.com',
-  'http://localhost:5173',
-  'https://olivedrab-okapi-230376.hostingersite.com'
-];
+// Load allowed origins from .env or fallback to defaults
+const envOrigins = process.env.ALLOWED_ORIGINS;
+const ALLOWED_ORIGINS = envOrigins 
+  ? envOrigins.split(',').map(o => o.trim()).filter(Boolean)
+  : [
+      'https://midnightblue-moose-410428.hostingersite.com',
+      'https://slategrey-antelope-260243.hostingersite.com',
+      'http://localhost:5173',
+      'https://olivedrab-okapi-230376.hostingersite.com'
+    ];
 
 app.use(cors({
   origin: function (origin, callback) {
@@ -173,7 +177,7 @@ app.get('*', (req, res) => {
 app.use((err, _req, res, _next) => {
   logger.error({ err }, '[Server] Unhandled error');
   const status = err.status || err.statusCode || 500;
-  res.status(status).json({ error: status === 500 ? 'Internal server error' : err.message });
+  res.status(status).json({ error: err.message });
 });
 
 const server = app.listen(PORT, () => {
