@@ -1,0 +1,19 @@
+{
+  "name": "packcatalog-e2e",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Playwright E2E tests for PackCatalog",
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "seed": "npm --prefix ../backend run seed",
+    "install-browsers": "playwright install --with-deps"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "dotenv": "^16.4.5"
+  }
+}

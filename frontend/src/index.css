@@ -1,0 +1,50 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --theme-primary-rgb: 30 58 138;
+  --theme-accent-rgb: 249 115 22;
+  --theme-primary: #1e3a8a;
+  --theme-accent: #f97316;
+  --theme-gradient-from: #1e3a8a;
+  --theme-gradient-to: #1e3a8a;
+  --theme-accent-gradient-from: #f97316;
+  --theme-accent-gradient-to: #f97316;
+  --theme-text: #111827;
+  --theme-heading: #111827;
+  --theme-font-size-base: 16px;
+  --theme-font-family: "Inter", system-ui, sans-serif;
+}
+
+/* Keep admin dashboard on fixed brand colors regardless of storefront theme */
+.dashboard-shell {
+  --theme-primary-rgb: 30 58 138;
+  --theme-accent-rgb: 249 115 22;
+  --theme-text: #111827;
+  --theme-heading: #111827;
+  --theme-font-size-base: 16px;
+  --theme-font-family: "Inter", system-ui, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--theme-font-family);
+  font-size: var(--theme-font-size-base);
+  color: var(--theme-text);
+}
+
+#root {
+  width: 100%;
+  max-width: 100%;
+  text-align: left;
+  min-height: 100vh;
+}
