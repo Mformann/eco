@@ -93,6 +93,8 @@ const envOrigins = process.env.ALLOWED_ORIGINS;
 const ALLOWED_ORIGINS = envOrigins 
   ? envOrigins.split(',').map(o => o.trim()).filter(Boolean)
   : [
+      'https://flowaxxispackaging.com',
+      'https://www.flowaxxispackaging.com',
       'https://midnightblue-moose-410428.hostingersite.com',
       'https://slategrey-antelope-260243.hostingersite.com',
       'http://localhost:5173',
